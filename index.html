@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Une galerie de photos interactive et accessible au clavier et à la souris.">
+
+    <title>Galerie de photos interactive</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <p class="eyebrow">GALERIE PHOTO</p>
+
+        <h1>Explorez le monde en images</h1>
+
+        <p class="intro">
+            Survolez une photo ou sélectionnez-la avec la touche Tab
+            pour l'afficher en grand.
+        </p>
+    </header>
+
+    <main class="container">
+
+        <section class="gallery" aria-labelledby="gallery-title">
+
+            <h2 id="gallery-title">Ma collection de photos</h2>
+
+            <div id="image" class="featured-image" role="status" aria-live="polite">
+                <p class="featured-message">
+                    Choisissez une photo pour la découvrir ici.
+                </p>
+            </div>
+
+            <div class="thumbnail-grid" role="group" aria-label="Photos de la galerie">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
+                    alt="Montagnes verdoyantes sous un ciel lumineux"
+                    data-caption="Montagnes verdoyantes">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=85"
+                    alt="Plage de sable blanc avec une eau turquoise"
+                    data-caption="Une plage turquoise">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=85"
+                    alt="Lac calme entouré de montagnes et de sapins"
+                    data-caption="Un lac au milieu des montagnes">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=85"
+                    alt="Soleil levant au-dessus d'un paysage naturel"
+                    data-caption="Un lever de soleil">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=700&q=85"
+                    alt="Champ de fleurs colorées éclairé par le soleil"
+                    data-caption="Un champ fleuri">
+
+                <img class="preview"
+                    src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=85"
+                    alt="Vagues de l'océan qui arrivent sur le rivage"
+                    data-caption="Les vagues de l'océan">
+
+            </div>
+
+            <p class="keyboard-help">
+                Astuce : utilisez Tab pour parcourir les photos
+                et Maj + Tab pour revenir en arrière.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Projet réalisé dans le cadre du TP :
+            galerie interactive et accessible.
+        </p>
+    </footer>
+
+</body>
+</html>
